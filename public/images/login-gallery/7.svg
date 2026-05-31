@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#061b1f"/>
+  <linearGradient id="l" x1="0" x2="1"><stop stop-color="#3d2c20"/><stop offset="1" stop-color="#123b3a"/></linearGradient><rect width="1200" height="720" fill="url(#l)" opacity=".82"/>
+  <path d="M0 330 C180 260 310 300 440 210 C610 94 760 310 1200 170 V720 H0Z" fill="#6e492a" opacity=".45"/>
+  <g transform="translate(170 310)">
+    <path d="M0 205 C70 20 210 -30 310 205Z" fill="#a16a3c" stroke="#d8a84e" stroke-width="6"/>
+    <path d="M340 205 C410 35 550 -20 650 205Z" fill="#8d5f38" stroke="#d8a84e" stroke-width="6"/>
+    <path d="M680 205 C750 40 880 -5 980 205Z" fill="#7c5435" stroke="#d8a84e" stroke-width="6"/>
+    <circle cx="155" cy="150" r="48" fill="#061b1f" stroke="#31d6c7" stroke-width="5"/>
+    <circle cx="495" cy="154" r="44" fill="#061b1f" stroke="#31d6c7" stroke-width="5"/>
+    <circle cx="835" cy="154" r="42" fill="#061b1f" stroke="#31d6c7" stroke-width="5"/>
+  </g>
+  <path d="M0 565 C200 525 390 620 610 560 C810 510 980 600 1200 540 V720 H0Z" fill="#031719" opacity=".75"/>
+</svg>

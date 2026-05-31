@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local package caches
+.npm-cache/
+.pnpm-store/
+
+# Temporary document renders
+.docx_render_check/
+.manual_doc_render/
+.manual_doc_render3/
+
+# Local logs
+*.log
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
